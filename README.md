@@ -7,11 +7,21 @@
   **Finance**, **banking** and **investments** are my captivations. Thus, to deepen my knolege on stocks analysis, I decided to take a bachelor's degree in CS. Ultimately, my favourite subjects have been `databases` and `machine learning`.<br>
 </div>
 
+---
+## Personal project
+
+### O Proximo Aporte (The Next Contribution)
+> My little baby 👶🏼 <BR>
+> [📈 O Proximo Aporte](https://github.com/feed0/OProximoAporte)
+
+--- 
+## Study repos
+
 Check out my [⭐️ star](https://github.com/feed0?tab=stars) lists
 
 > Specially my [🐦‍🔥 Swift UI Apple Developer Tutorials](https://github.com/stars/feed0/lists/apple-developer-tutorial) list 
 
- > As well as my [🏛️ Swift Design Patterns](https://github.com/stars/feed0/lists/swift-design-patterns) list
+> As well as my [🏛️ Swift Design Patterns](https://github.com/stars/feed0/lists/swift-design-patterns) list
 
 > And dont forget my LeetCode problem solutions in [🔥 LeetCode](https://github.com/stars/feed0/lists/leetcode) list
 
