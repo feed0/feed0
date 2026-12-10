@@ -3,6 +3,8 @@
   ## Hi there 👋
 
   I am a junior **SwiftUI Software Engineer** working on a global scale e-commerce and delivery app.
+
+  Recently I am seeking the Claude Certified Developer badge!
   
   **Finance**, **banking** and **investments** are my captivations. Thus, to deepen my knolege on stocks analysis, I decided to take a bachelor's degree in CS. Ultimately, my favourite subjects have been `databases` and `machine learning`.<br>
 </div>
@@ -18,6 +20,8 @@
 ## Study repos
 
 Check out my [⭐️ star](https://github.com/feed0?tab=stars) lists
+
+> CCDv-F [🐙 Claude Certified Developer Foundations - Building with the Claude API](https://github.com/feed0/building_with_claude_api)
 
 > One more thing! I have a playground for testing swift docs snippets from [📄 Swfit Docs Org](https://github.com/stars/feed0/lists/swift-docs) 
 
